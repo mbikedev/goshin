@@ -1,18 +1,19 @@
 import Link from "next/link";
+import HeroCarousel from "@/components/HeroCarousel";
+
+const HERO_IMAGES = [
+  "/images/hero/img11.jpg",
+  "/images/hero/img12.jpg",
+  "/images/hero/img13.jpg",
+  "/images/hero/img14.jpg",
+];
 
 export default function Home() {
   return (
     <main>
       {/* Hero */}
       <section className="relative overflow-hidden bg-judo-blue text-white">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-20"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(45deg, #ffffff 0, #ffffff 1px, transparent 1px, transparent 14px)",
-          }}
-        />
-        <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/10 blur-3xl" />
+        <HeroCarousel images={HERO_IMAGES} />
         <div className="relative mx-auto flex max-w-6xl flex-col items-start gap-6 px-5 py-24 sm:py-32">
           <span className="rounded-full bg-white/15 px-4 py-1 text-xs font-bold uppercase tracking-widest">
             Sinds 1965 &middot; Sint-Amandsberg (Gent)

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
@@ -13,6 +14,7 @@ const trainers = [
     born: "1952",
     grade: "Zwarte gordel · 7de Dan",
     role: "Hoofdtrainer Goshin · Trainer A (BLOSO)",
+    photo: "/images/Trainers/rita.jpg",
     results: [
       "Voormalig lid Belgische Nationale Judo Ploeg",
       "13 keer kampioen van België tussen 1970–1985",
@@ -23,6 +25,7 @@ const trainers = [
     born: "1975",
     grade: "Zwarte gordel · 6de Dan",
     role: "Lic. Lichamelijke Opvoeding & Trainer A (BLOSO) · Trainer Topsportschool Antwerpen",
+    photo: "/images/Trainers/franklin.jpg",
     results: [
       "Voormalig lid Cubaanse Nationale Ploeg",
       "8 keer kampioen van Cuba",
@@ -34,6 +37,7 @@ const trainers = [
     born: "1957",
     grade: "Zwarte gordel · 2de Dan",
     role: "Jeugdsportbegeleider (BLOSO)",
+    photo: "/images/Trainers/jean.jpg",
     results: [
       "Belgisch kampioen Masters 2013 / 2015 (-73kg)",
       "2de Prov. Kampioenschap O.-Vl. Juniors 1976",
@@ -45,6 +49,7 @@ const trainers = [
     born: "1969",
     grade: "Zwarte gordel · 1de Dan",
     role: "Jeugdsportbegeleider (BLOSO)",
+    photo: "/images/Trainers/gabriel.jpg",
     results: [
       "Belgisch kampioen Masters 2015 (-81kg)",
       "10 shiai punten als 1e Kyu",
@@ -55,6 +60,7 @@ const trainers = [
     born: "1976",
     grade: "Zwarte gordel · 1de Dan",
     role: "Lic. orthopedagogiek & Instructeur in het jeugdwerk",
+    photo: "/images/Trainers/maarten.jpg",
     results: [
       "Kampioen van Vlaanderen Juniors 1994",
       "Ettelijke ereplaatsen op nationale en internationale tornooien",
@@ -65,19 +71,20 @@ const trainers = [
     born: "1988",
     grade: "Zwarte gordel · 1de Dan",
     role: "Aspirant initiator (Judo Vlaanderen)",
+    photo: null,
     results: [],
   },
 ];
 
 const bestuur = [
-  { name: "Maarten Floré", role: "Voorzitter" },
-  { name: "Bart Schelfhout", role: "Secretaris & Ledenadministratie" },
-  { name: "Rita Vercauteren", role: "Penningmeester" },
-  { name: "Gabriël Spataru", role: "Jeugdtrainer" },
-  { name: "David Verween", role: "Begeleider competities" },
-  { name: "Franklin Pereira Reyes", role: "Trainer" },
-  { name: "Laurence Declunder", role: "Ledenadministratie" },
-  { name: "Andrea Vercauteren", role: "Ledenadministratie" },
+  { name: "Maarten Floré", role: "Voorzitter", photo: "/images/Bestuur/maarten.jpg" },
+  { name: "Bart Schelfhout", role: "Secretaris & Ledenadministratie", photo: "/images/Bestuur/bart.jpg" },
+  { name: "Rita Vercauteren", role: "Penningmeester", photo: "/images/Bestuur/rita.jpg" },
+  { name: "Gabriël Spataru", role: "Jeugdtrainer", photo: "/images/Bestuur/gabriel.jpg" },
+  { name: "David Verween", role: "Begeleider competities", photo: "/images/Bestuur/david.jpg" },
+  { name: "Franklin Pereira Reyes", role: "Trainer", photo: "/images/Bestuur/franklin.jpg" },
+  { name: "Laurence Declunder", role: "Ledenadministratie", photo: "/images/Bestuur/laurence.jpg" },
+  { name: "Andrea Vercauteren", role: "Ledenadministratie", photo: "/images/Bestuur/andrea.jpg" },
 ];
 
 export default function ClubPage() {
@@ -99,14 +106,32 @@ export default function ClubPage() {
               key={t.name}
               className="flex flex-col rounded-xl border border-judo-ink/10 bg-white p-6 shadow-sm"
             >
-              <div className="mb-3 h-1 w-10 rounded-full bg-judo-blue" />
-              <h3 className="text-lg font-bold tracking-tight">
-                {t.name}{" "}
-                <span className="font-normal text-judo-ink/40">
-                  °{t.born}
-                </span>
-              </h3>
-              <p className="mt-1 text-sm font-semibold text-judo-blue">
+              <div className="mb-4 flex items-center gap-4">
+                {t.photo ? (
+                  <Image
+                    src={t.photo}
+                    alt={t.name}
+                    width={64}
+                    height={64}
+                    className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-judo-blue/10"
+                  />
+                ) : (
+                  <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-judo-blue/10 text-lg font-black text-judo-blue">
+                    {t.name
+                      .split(" ")
+                      .map((n) => n[0])
+                      .join("")
+                      .slice(0, 2)}
+                  </span>
+                )}
+                <div>
+                  <h3 className="text-lg font-bold tracking-tight">
+                    {t.name}
+                  </h3>
+                  <p className="text-xs text-judo-ink/40">°{t.born}</p>
+                </div>
+              </div>
+              <p className="text-sm font-semibold text-judo-blue">
                 {t.grade}
               </p>
               <p className="mt-1 text-xs text-judo-ink/60">{t.role}</p>
@@ -149,10 +174,19 @@ export default function ClubPage() {
             {bestuur.map((b) => (
               <div
                 key={`${b.name}-${b.role}`}
-                className="rounded-xl border border-judo-ink/10 p-5"
+                className="flex items-center gap-3 rounded-xl border border-judo-ink/10 p-5"
               >
-                <p className="font-bold tracking-tight">{b.name}</p>
-                <p className="text-sm text-judo-ink/60">{b.role}</p>
+                <Image
+                  src={b.photo}
+                  alt={b.name}
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 shrink-0 rounded-full object-cover ring-2 ring-judo-blue/10"
+                />
+                <div>
+                  <p className="font-bold tracking-tight">{b.name}</p>
+                  <p className="text-sm text-judo-ink/60">{b.role}</p>
+                </div>
               </div>
             ))}
           </div>

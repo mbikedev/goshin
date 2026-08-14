@@ -58,7 +58,7 @@ export default function TrainerGrid({ trainers }: { trainers: Trainer[] }) {
                 type="button"
                 onClick={() => setOpenIndex(i)}
                 aria-label={`Bekijk foto van ${t.name}`}
-                className="group relative shrink-0 rounded-full outline-none focus-visible:ring-2 focus-visible:ring-judo-blue"
+                className="group relative shrink-0 cursor-pointer rounded-full outline-none focus-visible:ring-2 focus-visible:ring-judo-blue"
               >
                 {t.photo ? (
                   <Image
@@ -105,7 +105,7 @@ export default function TrainerGrid({ trainers }: { trainers: Trainer[] }) {
               type="button"
               onClick={() => setOpenIndex(null)}
               aria-label="Sluiten"
-              className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
+              className="absolute right-3 top-3 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
             >
               <svg viewBox="0 0 20 20" fill="currentColor" className="h-5 w-5">
                 <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
@@ -122,7 +122,7 @@ export default function TrainerGrid({ trainers }: { trainers: Trainer[] }) {
                       i === null ? i : (i - 1 + trainers.length) % trainers.length,
                     )
                   }
-                  className="absolute left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
+                  className="absolute left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
                 >
                   &lsaquo;
                 </button>
@@ -132,7 +132,7 @@ export default function TrainerGrid({ trainers }: { trainers: Trainer[] }) {
                   onClick={() =>
                     setOpenIndex((i) => (i === null ? i : (i + 1) % trainers.length))
                   }
-                  className="absolute right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
+                  className="absolute right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
                 >
                   &rsaquo;
                 </button>

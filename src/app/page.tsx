@@ -52,13 +52,13 @@ export default function Home() {
         className="mx-auto -mt-10 max-w-6xl px-5 sm:-mt-14"
       >
         <div className="grid gap-6 rounded-xl bg-white p-6 shadow-xl shadow-black/10 sm:grid-cols-3 sm:p-8">
-          <div className="flex items-start gap-4">
+          <div className="flex items-center gap-4">
             <Image
               src="/images/img/A0/LagoRozebroeken.png"
               alt="LAGO Gent Rozebroeken"
-              width={56}
-              height={56}
-              className="h-14 w-14 shrink-0 object-contain"
+              width={148}
+              height={148}
+              className="h-20 w-20 shrink-0 object-contain"
             />
             <div>
               <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-judo-blue">

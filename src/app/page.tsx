@@ -106,7 +106,7 @@ export default function Home() {
       </section>
 
       {/* CTA box + Calendar + Facebook feed */}
-      <section className="mx-auto max-w-6xl px-5 py-20">
+      <section id="kalender" className="mx-auto max-w-6xl px-5 py-20">
         <div className="grid gap-6 lg:grid-cols-3">
           <div className="flex flex-col gap-6 lg:col-span-2">
             <div className="relative overflow-hidden rounded-xl shadow-sm">

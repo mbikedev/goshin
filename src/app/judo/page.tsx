@@ -33,6 +33,7 @@ export default function JudoPage() {
         eyebrow="De judosport"
         title="Judo: de zachte weg"
         lead="Van Japanse zelfverdedigingskunst tot olympische topsport."
+        image="/images/hero/img12.jpg"
       />
 
       <section className="mx-auto max-w-4xl px-5 py-16">

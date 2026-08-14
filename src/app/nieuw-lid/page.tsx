@@ -15,6 +15,7 @@ export default function NieuwLidPage() {
         eyebrow="Nieuwe leden"
         title="Informatie voor nieuwe leden"
         lead="Kom gewoon eens langs en proef gratis van judo, zonder verplichtingen."
+        image="/images/hero/img13.jpg"
       />
 
       <section className="mx-auto max-w-4xl px-5 py-16">

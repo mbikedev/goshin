@@ -1,14 +1,59 @@
 import Link from "next/link";
+import Image from "next/image";
+import GoogleMap from "./GoogleMap";
 
 export default function Footer() {
   return (
     <footer id="contact" className="mt-auto border-t border-judo-ink/10 bg-judo-cream text-judo-ink/70">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-4">
+      <div className="mx-auto max-w-6xl px-5 pt-14">
+        <div className="grid gap-4 overflow-hidden rounded-xl border border-judo-ink/10 shadow-sm sm:grid-cols-2">
+          <GoogleMap className="h-64 w-full sm:h-80" />
+          <div className="flex flex-col justify-center gap-4 bg-judo-blue p-6 text-white sm:p-8">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-white/60">
+                Locatie
+              </p>
+              <p className="mt-1 text-sm">
+                Sporthal Rozebroeken
+                <br />
+                Victor Braeckmanlaan 180
+                <br />
+                BE-9040 Sint-Amandsberg (Gent)
+              </p>
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-white/60">
+                Telefoon
+              </p>
+              <a href="tel:+32498162713" className="mt-1 block text-sm hover:underline">
+                0498 16 27 13
+              </a>
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-white/60">
+                E-mail
+              </p>
+              <a
+                href="mailto:info@goshin.be"
+                className="mt-1 block text-sm hover:underline"
+              >
+                info@goshin.be
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-3">
         <div>
           <div className="mb-3 flex items-center gap-2">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-judo-blue text-sm font-black text-white">
-              G
-            </span>
+            <Image
+              src="/images/brand/goshin_logo.jpg"
+              alt="Judokwai Goshin Sint-Amandsberg"
+              width={36}
+              height={36}
+              className="h-9 w-9 rounded-full object-cover"
+            />
             <span className="text-base font-black uppercase tracking-wide text-judo-ink">
               Judoclub Goshin
             </span>
@@ -17,27 +62,6 @@ export default function Footer() {
             Recreatief en competitief judo voor iedereen tussen 6 en 99 jaar,
             in Sint-Amandsberg (Gent). Sinds 1965.
           </p>
-        </div>
-
-        <div>
-          <h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-judo-blue">
-            Contact
-          </h3>
-          <ul className="space-y-2 text-sm">
-            <li>Sporthal Rozebroeken</li>
-            <li>Victor Braeckmanlaan 180</li>
-            <li>9040 Sint-Amandsberg (Gent)</li>
-            <li className="pt-2">
-              <a href="tel:+32498162713" className="hover:text-judo-blue">
-                Tel: 0498 16 27 13
-              </a>
-            </li>
-            <li>
-              <a href="mailto:info@goshin.be" className="hover:text-judo-blue">
-                info@goshin.be
-              </a>
-            </li>
-          </ul>
         </div>
 
         <div>

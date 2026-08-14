@@ -31,6 +31,7 @@ export default function ActiefLidPage() {
         eyebrow="Actieve leden"
         title="Intern reglement & gedragscode"
         lead="Wat we van elkaar verwachten op en naast de mat."
+        image="/images/hero/img14.jpg"
       />
 
       <section className="mx-auto max-w-4xl px-5 py-16">

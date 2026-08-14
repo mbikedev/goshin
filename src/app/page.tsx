@@ -1,5 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import HeroCarousel from "@/components/HeroCarousel";
+import Calendar from "@/components/Calendar";
+import FacebookFeed from "@/components/FacebookFeed";
 
 const HERO_IMAGES = [
   "/images/hero/img11.jpg",
@@ -48,18 +51,27 @@ export default function Home() {
         id="trainingsuren"
         className="mx-auto -mt-10 max-w-6xl px-5 sm:-mt-14"
       >
-        <div className="grid gap-4 rounded-xl bg-white p-6 shadow-xl shadow-black/10 sm:grid-cols-3 sm:p-8">
-          <div>
-            <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-judo-blue">
-              Locatie
-            </h2>
-            <p className="text-sm leading-relaxed text-judo-ink/80">
-              Sporthal Rozebroeken
-              <br />
-              Victor Braeckmanlaan 180
-              <br />
-              9040 Sint-Amandsberg (Gent)
-            </p>
+        <div className="grid gap-6 rounded-xl bg-white p-6 shadow-xl shadow-black/10 sm:grid-cols-3 sm:p-8">
+          <div className="flex items-start gap-4">
+            <Image
+              src="/images/img/A0/LagoRozebroeken.png"
+              alt="LAGO Gent Rozebroeken"
+              width={56}
+              height={56}
+              className="h-14 w-14 shrink-0 object-contain"
+            />
+            <div>
+              <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-judo-blue">
+                Locatie
+              </h2>
+              <p className="text-sm leading-relaxed text-judo-ink/80">
+                Sporthal Rozebroeken
+                <br />
+                Victor Braeckmanlaan 180
+                <br />
+                9040 Sint-Amandsberg (Gent)
+              </p>
+            </div>
           </div>
           <div className="sm:border-l sm:border-judo-ink/10 sm:pl-6">
             <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-judo-blue">
@@ -93,42 +105,44 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Goshin */}
+      {/* CTA box + Calendar + Facebook feed */}
       <section className="mx-auto max-w-6xl px-5 py-20">
-        <h2 className="mb-2 text-sm font-bold uppercase tracking-widest text-judo-blue">
-          Waarom Goshin
-        </h2>
-        <p className="mb-10 max-w-2xl text-3xl font-black uppercase tracking-tight text-judo-ink">
-          Een club met geschiedenis, discipline en topcoaching
-        </p>
-        <div className="grid gap-6 sm:grid-cols-3">
-          {[
-            {
-              title: "Erkende trainers",
-              body: "Onze hoofdtrainers dragen de 7e en 6e Dan en coachten op nationaal en internationaal niveau.",
-            },
-            {
-              title: "Recreatief én competitief",
-              body: "Train zonder verplichtingen, of bouw mee aan een competitiecarrière. Jij bepaalt het tempo.",
-            },
-            {
-              title: "191 m² tatami",
-              body: "Een ruime, erkende dojo in Sporthal Rozebroeken, aangesloten bij Judo Vlaanderen en de IJF.",
-            },
-          ].map((item) => (
-            <div
-              key={item.title}
-              className="rounded-xl border border-judo-ink/10 bg-white p-6 shadow-sm"
-            >
-              <div className="mb-4 h-1 w-10 rounded-full bg-judo-blue" />
-              <h3 className="mb-2 text-lg font-bold uppercase tracking-tight">
-                {item.title}
-              </h3>
-              <p className="text-sm leading-relaxed text-judo-ink/70">
-                {item.body}
-              </p>
+        <div className="grid gap-6 lg:grid-cols-3">
+          <div className="flex flex-col gap-6 lg:col-span-2">
+            <div className="relative overflow-hidden rounded-xl shadow-sm">
+              <div className="relative h-56 w-full sm:h-64">
+                <Image
+                  src="/images/hero/img4.jpg"
+                  alt="Judoka's tijdens een grip"
+                  fill
+                  sizes="(min-width: 1024px) 66vw, 100vw"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-judo-blue/90 via-judo-blue/20 to-transparent" />
+              </div>
+              <div className="bg-white p-6 text-center sm:p-8">
+                <p className="text-lg font-black uppercase tracking-tight text-judo-ink sm:text-xl">
+                  Judoclub Goshin
+                </p>
+                <p className="mt-2 text-sm text-judo-ink/70">
+                  wil recreatief en competitief judo aanbieden voor iedereen
+                  tussen 6 en 99 jaar
+                </p>
+                <Link
+                  href="/nieuw-lid"
+                  className="mt-5 inline-block rounded-md bg-judo-blue px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition-transform hover:scale-105 hover:bg-judo-blue-dark"
+                >
+                  Eens proeven?
+                </Link>
+              </div>
             </div>
-          ))}
+
+            <Calendar />
+          </div>
+
+          <div className="lg:col-span-1">
+            <FacebookFeed />
+          </div>
         </div>
       </section>
 
@@ -139,20 +153,43 @@ export default function Home() {
             Nieuws
           </h2>
           <div className="rounded-xl bg-judo-cream p-6 sm:p-8">
-            <p className="mb-1 text-xs font-bold uppercase tracking-wide text-judo-blue">
-              Proficiat!
+            <p className="mb-4 text-lg font-black uppercase tracking-tight text-judo-ink">
+              Proficiat! examenupdate 12/&rsquo;21
             </p>
-            <p className="text-judo-ink/80">
-              Hoofdtrainer <strong>Rita Vercauteren</strong> haalde op
-              26.11.2021 haar <strong>7e Dan</strong>-graad. Op 11.12.2021
-              haalde trainer <strong>Franklin Pereira Reyes</strong> zijn{" "}
-              <strong>6e Dan</strong>-graad. Proficiat aan beiden!
-            </p>
+            <div className="grid gap-6 sm:grid-cols-2">
+              <div className="flex items-center gap-4">
+                <Image
+                  src="/images/Trainers/rita.jpg"
+                  alt="Rita Vercauteren"
+                  width={72}
+                  height={72}
+                  className="h-18 w-18 shrink-0 rounded-full object-cover"
+                />
+                <p className="text-sm text-judo-ink/80">
+                  Hoofdtrainer <strong>Rita Vercauteren</strong> haalde op
+                  26.11.2021 haar <strong>7e Dan</strong>-graad. PROFICIAT!
+                </p>
+              </div>
+              <div className="flex items-center gap-4">
+                <Image
+                  src="/images/Trainers/franklin.jpg"
+                  alt="Franklin Pereira Reyes"
+                  width={72}
+                  height={72}
+                  className="h-18 w-18 shrink-0 rounded-full object-cover"
+                />
+                <p className="text-sm text-judo-ink/80">
+                  Op 11.12.2021 haalde trainer{" "}
+                  <strong>Franklin Pereira Reyes</strong> zijn{" "}
+                  <strong>6e Dan</strong>-graad. PROFICIAT!
+                </p>
+              </div>
+            </div>
             <a
               href="https://www.facebook.com/judoclubgoshin"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block text-sm font-semibold text-judo-blue hover:underline"
+              className="mt-6 inline-block text-sm font-semibold text-judo-blue hover:underline"
             >
               Meer nieuws op Facebook &rarr;
             </a>

@@ -94,6 +94,7 @@ export default function ClubPage() {
         eyebrow="Judoclub Goshin vzw"
         title="De club"
         lead="Ondernemingsnr. 0879.456.042 &middot; Stichtingsjaar 1965"
+        image="/images/hero/img11.jpg"
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16">

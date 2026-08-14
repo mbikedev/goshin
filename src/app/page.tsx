@@ -17,7 +17,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-judo-blue text-white">
         <HeroCarousel images={HERO_IMAGES} />
-        <div className="relative mx-auto flex max-w-6xl flex-col items-start gap-6 px-5 py-24 sm:py-32">
+        <div className="relative mx-auto flex max-w-6xl flex-col items-start gap-5 px-5 py-14 sm:py-20">
           <span className="rounded-full bg-white/15 px-4 py-1 text-xs font-bold uppercase tracking-widest">
             Sinds 1965 &middot; Sint-Amandsberg (Gent)
           </span>

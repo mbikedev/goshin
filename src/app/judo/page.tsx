@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
@@ -33,7 +34,7 @@ export default function JudoPage() {
         eyebrow="De judosport"
         title="Judo: de zachte weg"
         lead="Van Japanse zelfverdedigingskunst tot olympische topsport."
-        image="/images/hero/img12.jpg"
+        image="/images/img/A4/img4.jpg"
       />
 
       <section className="mx-auto max-w-4xl px-5 py-16">
@@ -53,6 +54,18 @@ export default function JudoPage() {
             ook veel aandacht aan het geestelijke aspect, hetgeen in 1922
             uiteindelijk zijn vervolmaking kreeg met twee spreuken:
           </p>
+          <div className="float-right ml-5 mb-2 w-32 shrink-0 sm:w-40">
+            <Image
+              src="/images/img/A4/jigoro-kano.jpg"
+              alt="Meester Jigoro Kano"
+              width={453}
+              height={800}
+              className="w-full rounded-lg border border-judo-ink/10"
+            />
+            <p className="mt-1 text-center text-xs text-judo-ink/50">
+              Meester Jigoro Kano
+            </p>
+          </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="rounded-xl border border-judo-blue/20 bg-judo-blue/5 p-5">
               <p className="font-bold text-judo-blue">Seiryoku-zen&rsquo;yo</p>
@@ -195,7 +208,15 @@ export default function JudoPage() {
             De <strong>Dan-graden</strong> (Meestergraden), van 1e Dan tot
             10e Dan, worden uitgereikt door de Gradencommissie van Judo
             Vlaanderen. Hogere Dan-graden, zoals 11e en 12e Dan, worden als
-            eerbewijs uitgereikt.
+            eerbewijs uitgereikt.{" "}
+            <a
+              href="https://www.judovlaanderen.be/graden-techniek/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-judo-blue hover:underline"
+            >
+              Klik hier voor meer info.
+            </a>
           </p>
         </Section>
 
@@ -216,7 +237,15 @@ export default function JudoPage() {
             leerprogramma van het judo en onlosmakelijk verbonden aan de
             vorming van een Dan-graad. Op de Tsukinami Shiai kan men de
             nodige SDS-punten halen om als wedstrijdjudoka examen af te
-            leggen voor een Dan-graad.
+            leggen voor een Dan-graad.{" "}
+            <a
+              href="https://www.judovlaanderen.be/graden-techniek/shiai/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-judo-blue hover:underline"
+            >
+              Klik hier voor meer info.
+            </a>
           </p>
           <p>
             Veel judoka&rsquo;s nemen nooit deel aan officiële wedstrijden en

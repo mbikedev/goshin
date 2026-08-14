@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import TrainerGrid from "@/components/TrainerGrid";
 
@@ -72,7 +73,7 @@ const trainers = [
     born: "1988",
     grade: "Zwarte gordel · 1de Dan",
     role: "Aspirant initiator (Judo Vlaanderen)",
-    photo: null,
+    photo: "/images/img/A3/emmanuel.jpg",
     results: [],
   },
 ];
@@ -95,7 +96,7 @@ export default function ClubPage() {
         eyebrow="Judoclub Goshin vzw"
         title="De club"
         lead="Ondernemingsnr. 0879.456.042 &middot; Stichtingsjaar 1965"
-        image="/images/hero/img11.jpg"
+        image="/images/img/A3/dojo.jpg"
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16">
@@ -115,10 +116,35 @@ export default function ClubPage() {
             <h3 className="text-xs font-bold uppercase tracking-widest text-white/70">
               Erkende judoclub &mdash; lid van
             </h3>
-            <p className="mt-1 text-sm text-white/80">
-              Judo Vlaanderen &middot; Belgische Judobond &middot;
-              Internationale Judofederatie
-            </p>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              <span className="flex h-12 items-center rounded-md bg-white px-3">
+                <Image
+                  src="/images/Bestuur/logoJudoVlaanderen.png"
+                  alt="Judo Vlaanderen"
+                  width={80}
+                  height={40}
+                  className="h-8 w-auto object-contain"
+                />
+              </span>
+              <span className="flex h-12 items-center rounded-md bg-white px-3">
+                <Image
+                  src="/images/img/A3/logoBjudoB.png"
+                  alt="Belgische Judobond"
+                  width={40}
+                  height={40}
+                  className="h-9 w-auto object-contain"
+                />
+              </span>
+              <span className="flex h-12 items-center rounded-md bg-white px-3">
+                <Image
+                  src="/images/Bestuur/logoIJF.png"
+                  alt="Internationale Judofederatie"
+                  width={80}
+                  height={40}
+                  className="h-8 w-auto object-contain"
+                />
+              </span>
+            </div>
           </div>
         </div>
       </section>
@@ -162,7 +188,15 @@ export default function ClubPage() {
           onze vaste stek in de dojo van Rozebroeken.
         </p>
         <p className="mt-4 text-sm leading-relaxed text-judo-ink/80">
-          Voor foto&rsquo;s vanaf 2013, bekijk onze{" "}
+          Zie je graag onze rijke geschiedenis ge&iuml;llustreerd, neem dan
+          een kijkje in ons{" "}
+          <Link
+            href="/club/fotoarchief"
+            className="font-semibold text-judo-blue hover:underline"
+          >
+            fotoarchief
+          </Link>{" "}
+          (tot 2013). Voor foto&rsquo;s vanaf 2013, bekijk onze{" "}
           <a
             href="https://www.facebook.com/judoclubgoshin"
             target="_blank"
@@ -173,6 +207,18 @@ export default function ClubPage() {
           </a>
           .
         </p>
+
+        <div className="my-14 h-px bg-judo-ink/10" />
+
+        <h2 className="mb-6 text-2xl font-black uppercase tracking-tight">
+          Japanse begrippen
+        </h2>
+        <Link
+          href="/club/woordenlijst"
+          className="font-semibold text-judo-blue hover:underline"
+        >
+          Japanse woordenlijst &amp; judotermen &rarr;
+        </Link>
 
         <div className="my-14 h-px bg-judo-ink/10" />
 
@@ -200,6 +246,13 @@ export default function ClubPage() {
           judokennis zijn belangrijke factoren om deze toestemming te
           krijgen.
         </p>
+
+        <Link
+          href="/club/getuigenissen"
+          className="mt-6 inline-block font-semibold text-judo-blue hover:underline"
+        >
+          Getuigenissen &rarr;
+        </Link>
 
         <p className="mt-10 text-xs text-judo-ink/40">
           Laatste aanpassing: 21/01/2024

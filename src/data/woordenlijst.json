@@ -1,0 +1,625 @@
+[
+  {
+    "letter": "A",
+    "terms": [
+      {
+        "term": "Ashi",
+        "meaning": "voet, been"
+      },
+      {
+        "term": "Awasete",
+        "meaning": "opgeteld, samengevoegd"
+      },
+      {
+        "term": "Ayumi",
+        "meaning": "verplaatsing"
+      }
+    ]
+  },
+  {
+    "letter": "B",
+    "terms": [
+      {
+        "term": "Barai (of Harai)",
+        "meaning": "wegvegen, wegmaaien"
+      }
+    ]
+  },
+  {
+    "letter": "D",
+    "terms": [
+      {
+        "term": "Dan",
+        "meaning": "stap, trede, zwarte band"
+      },
+      {
+        "term": "De",
+        "meaning": "vooruitbrengen"
+      },
+      {
+        "term": "Do",
+        "meaning": "weg"
+      },
+      {
+        "term": "Dojo",
+        "meaning": "oefenzaal"
+      }
+    ]
+  },
+  {
+    "letter": "E",
+    "terms": [
+      {
+        "term": "Eri",
+        "meaning": "kraag, revers"
+      }
+    ]
+  },
+  {
+    "letter": "G",
+    "terms": [
+      {
+        "term": "Gaeshi (zie Kaeshi)",
+        "meaning": "tegenaanval, overname van aanval"
+      },
+      {
+        "term": "Gake",
+        "meaning": "haken"
+      },
+      {
+        "term": "Garami",
+        "meaning": "oprollen"
+      },
+      {
+        "term": "Gari",
+        "meaning": "met kleine boog wegvegen, maaien"
+      },
+      {
+        "term": "Gatame (zie Katame)",
+        "meaning": "houdgreep, controle"
+      },
+      {
+        "term": "Geiko",
+        "meaning": "oefening"
+      },
+      {
+        "term": "Gesa (zie Kesa)",
+        "meaning": "schuin, diagonaal"
+      },
+      {
+        "term": "Go",
+        "meaning": "vijf"
+      },
+      {
+        "term": "Goshi (zie Koshi)",
+        "meaning": "heup, zijde"
+      },
+      {
+        "term": "Goshin",
+        "meaning": "zelfverdediging"
+      },
+      {
+        "term": "Guruma",
+        "meaning": "wiel, rad"
+      },
+      {
+        "term": "Gyaku",
+        "meaning": "omgekeerd, tegenovergesteld"
+      }
+    ]
+  },
+  {
+    "letter": "H",
+    "terms": [
+      {
+        "term": "Hadaka",
+        "meaning": "naakt"
+      },
+      {
+        "term": "Hajime",
+        "meaning": "begin"
+      },
+      {
+        "term": "Hane",
+        "meaning": "vleugel"
+      },
+      {
+        "term": "Hansoku",
+        "meaning": "de wet overtreden"
+      },
+      {
+        "term": "Hansokumake",
+        "meaning": "uitsluiting, verliezen door zware overtreding"
+      },
+      {
+        "term": "Hantei",
+        "meaning": "oordeel, uitspraak"
+      },
+      {
+        "term": "Hara",
+        "meaning": "buik"
+      },
+      {
+        "term": "Harai (zie Barai)",
+        "meaning": "wegvegen, wegmaaien"
+      },
+      {
+        "term": "Hidari",
+        "meaning": "links"
+      },
+      {
+        "term": "Hikiwake",
+        "meaning": "onbesliste kamp"
+      },
+      {
+        "term": "Hiza",
+        "meaning": "knie"
+      },
+      {
+        "term": "Hon",
+        "meaning": "basis, fundamenteel"
+      }
+    ]
+  },
+  {
+    "letter": "I",
+    "terms": [
+      {
+        "term": "Ippon",
+        "meaning": "punt, zijkant, zijde"
+      }
+    ]
+  },
+  {
+    "letter": "J",
+    "terms": [
+      {
+        "term": "Jigotai",
+        "meaning": "verdedigingshouding"
+      },
+      {
+        "term": "Jime (zie Shime)",
+        "meaning": "verwurgen, verwurging"
+      },
+      {
+        "term": "Jitsu",
+        "meaning": "techniek, vaardigheid"
+      },
+      {
+        "term": "Ju",
+        "meaning": "soepel, zachtjes"
+      },
+      {
+        "term": "Judogi",
+        "meaning": "judo kledij"
+      },
+      {
+        "term": "Judoka",
+        "meaning": "beoefenaar van judo"
+      },
+      {
+        "term": "Juji",
+        "meaning": "gekruist, kruis"
+      }
+    ]
+  },
+  {
+    "letter": "K",
+    "terms": [
+      {
+        "term": "Kaeshi",
+        "meaning": "teruggeven, tegenaanval, overname van aanval"
+      },
+      {
+        "term": "Kaeten",
+        "meaning": "rollen"
+      },
+      {
+        "term": "Kake",
+        "meaning": "worp"
+      },
+      {
+        "term": "Kami",
+        "meaning": "bovenop"
+      },
+      {
+        "term": "Kansetsu (zie Kwansetsu)",
+        "meaning": "gewricht"
+      },
+      {
+        "term": "Kata",
+        "meaning": "schouder, vastgestelde oefenvorm"
+      },
+      {
+        "term": "Kataha",
+        "meaning": "vleugellam, de helft"
+      },
+      {
+        "term": "Katame (zie Gatame)",
+        "meaning": "vastpakken, controle"
+      },
+      {
+        "term": "Katate",
+        "meaning": "met één hand"
+      },
+      {
+        "term": "Kesa (zie Gesa)",
+        "meaning": "schuin, diagonaal"
+      },
+      {
+        "term": "Kiai",
+        "meaning": "kreet om de tegenstander af te leiden"
+      },
+      {
+        "term": "Kio",
+        "meaning": "groep, beginsel"
+      },
+      {
+        "term": "Ko",
+        "meaning": "klein"
+      },
+      {
+        "term": "Kodokan",
+        "meaning": "moederschool van juko in Japan"
+      },
+      {
+        "term": "Komi",
+        "meaning": "in elkaar, samengeperst"
+      },
+      {
+        "term": "Koshi (zie Goshi)",
+        "meaning": "heup, zijde"
+      },
+      {
+        "term": "Kumi",
+        "meaning": "greep, nemen"
+      },
+      {
+        "term": "Kumi kata",
+        "meaning": "methode van vastpakken"
+      },
+      {
+        "term": "Kuzure",
+        "meaning": "variatie, variante"
+      },
+      {
+        "term": "Kuzushi",
+        "meaning": "vernietigen, omverhalen"
+      },
+      {
+        "term": "Kwai",
+        "meaning": "club, gemeenschap"
+      },
+      {
+        "term": "Kwansetsu (zie Kansetsu)",
+        "meaning": "gewricht"
+      },
+      {
+        "term": "Kyu",
+        "meaning": "klas, leerlinggraad"
+      }
+    ]
+  },
+  {
+    "letter": "M",
+    "terms": [
+      {
+        "term": "Mae",
+        "meaning": "voorkant, voorwaarts"
+      },
+      {
+        "term": "Maitta",
+        "meaning": "opgeven"
+      },
+      {
+        "term": "Maki",
+        "meaning": "inrollen"
+      },
+      {
+        "term": "Makura",
+        "meaning": "hoofdkussen"
+      },
+      {
+        "term": "Mata",
+        "meaning": "binnenkant van de dij"
+      },
+      {
+        "term": "Mate",
+        "meaning": "stop, breek, wacht"
+      },
+      {
+        "term": "Migi",
+        "meaning": "rechter, rechts"
+      },
+      {
+        "term": "Morote",
+        "meaning": "met beide handen"
+      }
+    ]
+  },
+  {
+    "letter": "N",
+    "terms": [
+      {
+        "term": "Nage",
+        "meaning": "werpen"
+      },
+      {
+        "term": "Ne",
+        "meaning": "naar bed, op de grond"
+      },
+      {
+        "term": "Ne Waza",
+        "meaning": "techniek op de grond"
+      }
+    ]
+  },
+  {
+    "letter": "O",
+    "terms": [
+      {
+        "term": "O",
+        "meaning": "groot"
+      },
+      {
+        "term": "Obi",
+        "meaning": "gordel, band"
+      },
+      {
+        "term": "Okuri",
+        "meaning": "twee, paar"
+      },
+      {
+        "term": "Osae",
+        "meaning": "gewicht, druk"
+      },
+      {
+        "term": "Osae komi",
+        "meaning": "houdgreep"
+      },
+      {
+        "term": "Otoshi",
+        "meaning": "laten vallen"
+      }
+    ]
+  },
+  {
+    "letter": "R",
+    "terms": [
+      {
+        "term": "Randori",
+        "meaning": "oefengevecht, vrije oefening"
+      },
+      {
+        "term": "Rei",
+        "meaning": "buiging"
+      }
+    ]
+  },
+  {
+    "letter": "S",
+    "terms": [
+      {
+        "term": "Sabaki",
+        "meaning": "draaien, afwenden, ontwijken"
+      },
+      {
+        "term": "San",
+        "meaning": "drie"
+      },
+      {
+        "term": "Sankaku",
+        "meaning": "driehoek"
+      },
+      {
+        "term": "Sasae",
+        "meaning": "blokkeren"
+      },
+      {
+        "term": "Sensei",
+        "meaning": "leraar"
+      },
+      {
+        "term": "Seoi",
+        "meaning": "op de rug nemen"
+      },
+      {
+        "term": "Shiai",
+        "meaning": "competitie, wedstrijd"
+      },
+      {
+        "term": "Shido",
+        "meaning": "kleinste strafpunt"
+      },
+      {
+        "term": "Shiho",
+        "meaning": "vier punten, naar de vier windrichtingen"
+      },
+      {
+        "term": "Shime (zie Jime)",
+        "meaning": "verwurgen"
+      },
+      {
+        "term": "Shisei",
+        "meaning": "lichaamshouding"
+      },
+      {
+        "term": "Shizen (hon) tai",
+        "meaning": "normale houding"
+      },
+      {
+        "term": "Sode",
+        "meaning": "mouw, zijkant"
+      },
+      {
+        "term": "Sonomama",
+        "meaning": "niet bewegen"
+      },
+      {
+        "term": "Soremade",
+        "meaning": "einde, stop"
+      },
+      {
+        "term": "Soto",
+        "meaning": "buiten, aan de buitenkant"
+      },
+      {
+        "term": "Sukui",
+        "meaning": "oplepelen, opscheppen"
+      },
+      {
+        "term": "Sumi",
+        "meaning": "hoek"
+      },
+      {
+        "term": "Suri",
+        "meaning": "glijdend"
+      },
+      {
+        "term": "Sutemi",
+        "meaning": "opofferen"
+      }
+    ]
+  },
+  {
+    "letter": "T",
+    "terms": [
+      {
+        "term": "Tachi",
+        "meaning": "rechtop, staande"
+      },
+      {
+        "term": "Tai",
+        "meaning": "lichaam"
+      },
+      {
+        "term": "Tani",
+        "meaning": "dal, vallei"
+      },
+      {
+        "term": "Tatami",
+        "meaning": "mat, tapijt"
+      },
+      {
+        "term": "Tate",
+        "meaning": "verticaal, tegenover"
+      },
+      {
+        "term": "Te",
+        "meaning": "hand"
+      },
+      {
+        "term": "Toketa",
+        "meaning": "onderbroken, verbroken"
+      },
+      {
+        "term": "Tokui",
+        "meaning": "specialiteit"
+      },
+      {
+        "term": "Tomoe",
+        "meaning": "wiel, boog"
+      },
+      {
+        "term": "Tori",
+        "meaning": "hij die de techniek uitvoert"
+      },
+      {
+        "term": "Tsugi ashi",
+        "meaning": "verplaatsing al schuivend met de voeten"
+      },
+      {
+        "term": "Tsukkomi",
+        "meaning": "duwen"
+      },
+      {
+        "term": "Tsuri",
+        "meaning": "trekken en tillen"
+      }
+    ]
+  },
+  {
+    "letter": "U",
+    "terms": [
+      {
+        "term": "Uchi",
+        "meaning": "binnenkant"
+      },
+      {
+        "term": "Uchikomi",
+        "meaning": "vele malen herhalen van een oefening"
+      },
+      {
+        "term": "Ude",
+        "meaning": "arm"
+      },
+      {
+        "term": "Uke",
+        "meaning": "hij die de techniek ondergaat"
+      },
+      {
+        "term": "Ukemi",
+        "meaning": "valbreken"
+      },
+      {
+        "term": "Uki",
+        "meaning": "drijven, vliegen"
+      },
+      {
+        "term": "Ura",
+        "meaning": "tegenovergesteld"
+      },
+      {
+        "term": "Ushiro",
+        "meaning": "achteruit"
+      },
+      {
+        "term": "Utsuri",
+        "meaning": "wisselen"
+      }
+    ]
+  },
+  {
+    "letter": "W",
+    "terms": [
+      {
+        "term": "Waza",
+        "meaning": "werk, techniek, kunstgreep"
+      },
+      {
+        "term": "Waza-ari",
+        "meaning": "half punt"
+      },
+      {
+        "term": "Waza-ari awasete ippon",
+        "meaning": "twee halve punten omgezet tot een vol punt"
+      }
+    ]
+  },
+  {
+    "letter": "Y",
+    "terms": [
+      {
+        "term": "Yoko",
+        "meaning": "zijde"
+      },
+      {
+        "term": "Yoshi",
+        "meaning": "in orde, ga verder"
+      },
+      {
+        "term": "Yuko",
+        "meaning": "kleinste competitiescore"
+      }
+    ]
+  },
+  {
+    "letter": "Z",
+    "terms": [
+      {
+        "term": "Zempo",
+        "meaning": "voorwaarts"
+      }
+    ]
+  }
+]

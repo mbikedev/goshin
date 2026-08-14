@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
@@ -31,7 +32,18 @@ export default function ActiefLidPage() {
         eyebrow="Actieve leden"
         title="Intern reglement & gedragscode"
         lead="Wat we van elkaar verwachten op en naast de mat."
-        image="/images/hero/img14.jpg"
+        images={[
+          "/images/img/A2/451.jpg",
+          "/images/img/A2/00480.jpg",
+          "/images/img/A2/00490.jpg",
+          "/images/img/A2/00500.jpg",
+          "/images/img/A2/00510.jpg",
+          "/images/img/A2/00520.jpg",
+          "/images/img/A2/00530.jpg",
+          "/images/img/A2/00540.jpg",
+          "/images/img/A2/00550.jpg",
+          "/images/img/A2/450.jpg",
+        ]}
       />
 
       <section className="mx-auto max-w-4xl px-5 py-16">
@@ -186,9 +198,15 @@ export default function ActiefLidPage() {
 
         <div className="my-14 h-px bg-judo-ink/10" />
 
-        <h2 className="mb-6 text-2xl font-black uppercase tracking-tight">
+        <h2 className="mb-3 text-2xl font-black uppercase tracking-tight">
           GDPR &amp; SGOG
         </h2>
+        <Link
+          href="/gdpr"
+          className="mb-6 inline-block text-sm font-semibold text-judo-blue hover:underline"
+        >
+          GDPR (General Data Protection Regulation) &rarr;
+        </Link>
         <p className="mb-8 text-sm leading-relaxed text-judo-ink/80">
           Onze judoclub hecht veel belang aan de veiligheid op de mat en
           naast de mat. Dit omhelst ook jouw integriteit. Judo is een
@@ -227,8 +245,14 @@ export default function ActiefLidPage() {
         </p>
         <p className="text-sm leading-relaxed text-judo-ink/80">
           Mocht je je niet gehoord voelen met je klacht, kan je je ook wenden
-          tot de API van de Vlaamse Judofederatie
-          (judo@ethischecommissie.com). Daarnaast kan je ook steeds bellen
+          tot de API van de Vlaamse Judofederatie (
+          <a
+            href="mailto:judo@ethischecommissie.com"
+            className="font-semibold text-judo-blue hover:underline"
+          >
+            judo@ethischecommissie.com
+          </a>
+          ). Daarnaast kan je ook steeds bellen
           naar de hulplijn <strong>1712</strong>: ervaren hulpverleners geven
           je informatie en advies of kunnen je helpen met een goede
           doorverwijzing.

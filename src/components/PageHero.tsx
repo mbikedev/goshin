@@ -28,8 +28,8 @@ export default function PageHero({
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-judo-blue/95 via-judo-blue/85 to-judo-blue/50" />
-          <div className="absolute inset-0 bg-gradient-to-t from-judo-blue/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-judo-blue/80 via-judo-blue/45 to-judo-blue/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-judo-blue/40 via-transparent to-transparent" />
         </div>
       )}
       <div className="relative mx-auto max-w-6xl px-5 py-16 sm:py-24">

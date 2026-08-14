@@ -29,8 +29,8 @@ export default function HeroCarousel({ images }: { images: string[] }) {
           }`}
         />
       ))}
-      <div className="absolute inset-0 bg-gradient-to-r from-judo-blue/95 via-judo-blue/80 to-judo-blue/40" />
-      <div className="absolute inset-0 bg-gradient-to-t from-judo-blue/70 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-judo-blue/80 via-judo-blue/45 to-judo-blue/10" />
+      <div className="absolute inset-0 bg-gradient-to-t from-judo-blue/40 via-transparent to-transparent" />
     </div>
   );
 }

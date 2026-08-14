@@ -158,7 +158,7 @@ export default function NieuwLidPage() {
           </ul>
         </div>
 
-        <div className="mt-16 grid gap-4 sm:grid-cols-3">
+        <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <Link
             href="/actief-lid"
             className="rounded-xl border border-judo-ink/10 bg-white p-5 font-semibold text-judo-ink transition-colors hover:border-judo-blue/40 hover:text-judo-blue"
@@ -170,6 +170,12 @@ export default function NieuwLidPage() {
             className="rounded-xl border border-judo-ink/10 bg-white p-5 font-semibold text-judo-ink transition-colors hover:border-judo-blue/40 hover:text-judo-blue"
           >
             Onze trainers &rarr;
+          </Link>
+          <Link
+            href="/club/getuigenissen"
+            className="rounded-xl border border-judo-ink/10 bg-white p-5 font-semibold text-judo-ink transition-colors hover:border-judo-blue/40 hover:text-judo-blue"
+          >
+            Getuigenissen &rarr;
           </Link>
           <Link
             href="/judo"

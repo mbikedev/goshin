@@ -57,7 +57,13 @@ for fname in sorted(os.listdir(SRC_DIR)):
 
     # breadcrumb active span = page title
     active_m = re.search(r'<li class="active">\s*<span>(.*?)</span>', html, re.S)
-    title = active_m.group(1).strip() if active_m else fname
+    if active_m:
+        raw_title = re.sub(r'(?i)<br\s*/?>', " ", active_m.group(1))
+        raw_title = re.sub(r"<[^>]+>", "", raw_title)
+        raw_title = raw_title.replace("&rsquo;", "’").replace("&eacute;", "é").replace("&amp;", "&")
+        title = re.sub(r"\s+", " ", raw_title).strip()
+    else:
+        title = fname
 
     # parent breadcrumb (category label e.g. "2010 > ." or "2011: techniek Jean")
     crumbs = re.findall(r'<a href="A31Fotoarchief\.html#([^"]+)">([^<]+)</a>', html)
@@ -69,7 +75,13 @@ for fname in sorted(os.listdir(SRC_DIR)):
 
     # h3 heading
     h3_m = re.search(r'<h3[^>]*>(.*?)</h3>', section_html, re.S)
-    heading = re.sub(r"\s+", " ", h3_m.group(1)).strip() if h3_m else title
+    if h3_m:
+        raw_heading = re.sub(r'(?i)<br\s*/?>', " ", h3_m.group(1))
+        raw_heading = re.sub(r"<[^>]+>", "", raw_heading)
+        raw_heading = raw_heading.replace("&rsquo;", "’").replace("&eacute;", "é").replace("&amp;", "&")
+        heading = re.sub(r"\s+", " ", raw_heading).strip()
+    else:
+        heading = title
 
     # paragraphs (strip tags, decode <br>)
     paragraphs = []

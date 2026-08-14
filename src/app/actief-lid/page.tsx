@@ -133,6 +133,24 @@ export default function ActiefLidPage() {
           </p>
         </Section>
 
+        <div className="mb-12 flex flex-wrap gap-4 text-sm font-semibold">
+          <Link
+            href="/club#trainers"
+            className="text-judo-blue hover:underline"
+          >
+            Trainers &rarr;
+          </Link>
+          <Link
+            href="/club#bestuur"
+            className="text-judo-blue hover:underline"
+          >
+            Bestuur &rarr;
+          </Link>
+          <Link href="/#kalender" className="text-judo-blue hover:underline">
+            Kalender &rarr;
+          </Link>
+        </div>
+
         <div className="my-14 h-px bg-judo-ink/10" />
 
         <h2 className="mb-8 text-2xl font-black uppercase tracking-tight">

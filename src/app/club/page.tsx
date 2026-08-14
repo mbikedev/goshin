@@ -99,7 +99,7 @@ export default function ClubPage() {
         image="/images/img/A3/dojo.jpg"
       />
 
-      <section className="mx-auto max-w-6xl px-5 py-16">
+      <section id="trainers" className="mx-auto max-w-6xl px-5 py-16 scroll-mt-20">
         <h2 className="mb-8 text-2xl font-black uppercase tracking-tight">
           Trainers
         </h2>
@@ -149,7 +149,7 @@ export default function ClubPage() {
         </div>
       </section>
 
-      <section className="bg-white py-16">
+      <section id="bestuur" className="scroll-mt-20 bg-white py-16">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="mb-8 text-2xl font-black uppercase tracking-tight">
             Bestuur

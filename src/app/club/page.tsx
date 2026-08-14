@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/PageHero";
+import TrainerGrid from "@/components/TrainerGrid";
 
 export const metadata: Metadata = {
   title: "De club",
@@ -101,51 +102,7 @@ export default function ClubPage() {
         <h2 className="mb-8 text-2xl font-black uppercase tracking-tight">
           Trainers
         </h2>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {trainers.map((t) => (
-            <div
-              key={t.name}
-              className="flex flex-col rounded-xl border border-judo-ink/10 bg-white p-6 shadow-sm"
-            >
-              <div className="mb-4 flex items-center gap-4">
-                {t.photo ? (
-                  <Image
-                    src={t.photo}
-                    alt={t.name}
-                    width={64}
-                    height={64}
-                    className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-judo-blue/10"
-                  />
-                ) : (
-                  <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-judo-blue/10 text-lg font-black text-judo-blue">
-                    {t.name
-                      .split(" ")
-                      .map((n) => n[0])
-                      .join("")
-                      .slice(0, 2)}
-                  </span>
-                )}
-                <div>
-                  <h3 className="text-lg font-bold tracking-tight">
-                    {t.name}
-                  </h3>
-                  <p className="text-xs text-judo-ink/40">°{t.born}</p>
-                </div>
-              </div>
-              <p className="text-sm font-semibold text-judo-blue">
-                {t.grade}
-              </p>
-              <p className="mt-1 text-xs text-judo-ink/60">{t.role}</p>
-              {t.results.length > 0 && (
-                <ul className="mt-3 space-y-1 text-xs text-judo-ink/70">
-                  {t.results.map((r) => (
-                    <li key={r}>• {r}</li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          ))}
-        </div>
+        <TrainerGrid trainers={trainers} />
 
         <div className="mt-10 grid gap-4 rounded-xl bg-judo-blue p-6 text-white sm:grid-cols-2 sm:p-8">
           <div>

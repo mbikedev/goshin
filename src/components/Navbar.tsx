@@ -7,8 +7,8 @@ import { usePathname } from "next/navigation";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/nieuw-lid", label: "Nieuw lid" },
-  { href: "/actief-lid", label: "Actief lid" },
+  { href: "/nieuw-lid", label: "Info nieuw lid" },
+  { href: "/actief-lid", label: "Info actief lid" },
   { href: "/club", label: "Club" },
   { href: "/judo", label: "Judo" },
 ];
@@ -16,6 +16,7 @@ const links = [
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const visibleLinks = links.filter((link) => link.href !== pathname);
 
   return (
     <header className="sticky top-0 z-50 shadow-lg shadow-black/10">
@@ -60,22 +61,15 @@ export default function Navbar() {
           </Link>
 
           <nav className="hidden md:flex md:items-center md:gap-1">
-            {links.map((link) => {
-              const active = pathname === link.href;
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`rounded-md px-4 py-2 text-sm font-semibold uppercase tracking-wide transition-colors ${
-                    active
-                      ? "bg-white/15 text-white"
-                      : "text-white/80 hover:bg-white/10 hover:text-white"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              );
-            })}
+            {visibleLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="rounded-md px-4 py-2 text-sm font-semibold uppercase tracking-wide text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+              >
+                {link.label}
+              </Link>
+            ))}
           </nav>
 
           <button
@@ -106,16 +100,12 @@ export default function Navbar() {
 
         {open && (
           <nav className="flex flex-col border-t border-white/10 px-5 py-3 md:hidden">
-            {links.map((link) => (
+            {visibleLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className={`rounded-md px-3 py-3 text-sm font-semibold uppercase tracking-wide ${
-                  pathname === link.href
-                    ? "bg-white/15 text-white"
-                    : "text-white/80 hover:bg-white/10"
-                }`}
+                className="rounded-md px-3 py-3 text-sm font-semibold uppercase tracking-wide text-white/80 hover:bg-white/10"
               >
                 {link.label}
               </Link>
